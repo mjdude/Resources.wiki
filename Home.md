@@ -1,4 +1,7 @@
-Welcome to the algo-trading wiki!
+The plan is when i have time to commit and build my hobbyist predictive algos.
+
+Initial focus will be on crypto-currencies (e.g. Etherium)  
+ 
 # Links:
 * Framework for algo trading in python: [click here](http://gbeced.github.io/pyalgotrade/)
 * Predictive modelling vs rules based engine: [click here](http://systemtradersuccess.com/predictive-model-based-trading-systems-2/)
