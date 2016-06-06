@@ -21,6 +21,8 @@ Resources:
 * [SCSS and SASS](http://sass-lang.com/)
 * [Styling React with SCSS](http://hugogiraudel.com/2015/06/18/styling-react-components-in-sass/)
 
+# Testing
+* [JSBIN to quickly test code online](http://jsbin.com)
    
 # Algo-Trading
 Initial focus will be on crypto-currencies (e.g. Etherium)
