@@ -11,6 +11,8 @@ Resources:
 * [Nodeschool.io] (http://nodeschool.io/) (downloadable JavaScript and NodeJS tutorials)
 * [Eloquent JavaScript] (http://eloquentjavascript.net/) (free book with example code)
 * [Noisebridge front end web development](https://www.noisebridge.net/wiki/PyClass)
+* [First react app with bootstrap](http://tutorialzine.com/2015/04/first-webapp-react/)
+* [Setting up Webpack for ES6, React, SASS and Bootstrap](http://andrejgajdos.com/setting-up-webpack-for-es6-react-sass-and-bootstrap/)
 
 # Python
 * [Noisebridge Pyclasses](https://www.noisebridge.net/wiki/PyClass)
