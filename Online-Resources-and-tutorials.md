@@ -1,7 +1,7 @@
-Resources:
+This page contains a library of resources i've put together while trying out new coding techniques, languages and styles.
 
 
-#General  
+# General  
 * [Codecademy] (https://www.codecademy.com/learn) (interactive tutorials)
 * [Free Code Camp](http://freecodecamp.com/) (interactive tutorials)
 * [Exercism.io] (http://exercism.io/) (practice problems, runs in command line)
