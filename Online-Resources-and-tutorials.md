@@ -23,6 +23,7 @@ Resources:
 
 # Testing
 * [JSBIN to quickly test code online](http://jsbin.com)
+* [MJs assertion library for JS](https://github.com/mjackson/expect)
    
 # Algo-Trading
 Initial focus will be on crypto-currencies (e.g. Etherium)
