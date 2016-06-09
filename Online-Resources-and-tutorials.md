@@ -6,6 +6,7 @@ This page contains a library of resources i've put together while trying out new
 * [Free Code Camp](http://freecodecamp.com/) (interactive tutorials)
 * [Exercism.io] (http://exercism.io/) (practice problems, runs in command line)
 * [Code Wars](http://www.codewars.com/) (practice problems)
+* [RegEx 101](https://regex101.com/) (practice and test regular expressions)
 
 # Javascript
 * [Nodeschool.io] (http://nodeschool.io/) (downloadable JavaScript and NodeJS tutorials)
