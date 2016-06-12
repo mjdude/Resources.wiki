@@ -32,6 +32,9 @@ This page contains a library of resources i've put together while trying out new
 * [MJs assertion library for JS](https://github.com/mjackson/expect)
 * [JS test runner - Karma] (https://karma-runner.github.io/0.13/index.html)
 * [JS test framework - Mocha] (https://mochajs.org/) - Use this with a test runner like Karma
+
+### Website testing
+* [Test website loading and size at pingdom](https://tools.pingdom.com/)
    
 # Algo-Trading
 Initial focus will be on crypto-currencies (e.g. Etherium)
