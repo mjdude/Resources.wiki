@@ -34,7 +34,7 @@ This page contains a library of resources i've put together while trying out new
 * [JS test framework - Mocha] (https://mochajs.org/) - Use this with a test runner like Karma
 
 ### Website testing
-* [Test website loading and size at pingdom](https://tools.pingdom.com/)
+* [Analyse website loading and optimise at pingdom](https://tools.pingdom.com/)
    
 # Algo-Trading
 Initial focus will be on crypto-currencies (e.g. Etherium)
