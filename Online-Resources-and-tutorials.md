@@ -38,9 +38,10 @@ This page contains a library of resources i've put together while trying out new
 * [Analyse website loading and optimise at pingdom](https://tools.pingdom.com/)
 
 # Machine Learning
-* [Andrew Ng Coursera Machine Learning](https://www.coursera.org/learn/machine-learning/home/welcome) 
+* [Andrew Ng Coursera Machine Learning](https://www.coursera.org/learn/machine-learning/home/welcome)
+* [NodeJS simple recommendation engine](https://www.toptal.com/algorithms/predicting-likes-inside-a-simple-recommendation-engine) 
    
-# Algo-Trading
+### Algo-Trading
 Initial focus will be on crypto-currencies (e.g. Etherium)
 * [Framework for algo trading in python](http://gbeced.github.io/pyalgotrade/)
 * [Predictive modelling vs rules based engine](http://systemtradersuccess.com/predictive-model-based-trading-systems-2/)
