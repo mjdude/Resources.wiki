@@ -36,6 +36,9 @@ This page contains a library of resources i've put together while trying out new
 
 ### Website testing
 * [Analyse website loading and optimise at pingdom](https://tools.pingdom.com/)
+
+# Machine Learning
+* [Andrew Ng Coursera Machine Learning](https://www.coursera.org/learn/machine-learning/home/welcome) 
    
 # Algo-Trading
 Initial focus will be on crypto-currencies (e.g. Etherium)
