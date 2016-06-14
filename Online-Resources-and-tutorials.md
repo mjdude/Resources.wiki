@@ -27,6 +27,7 @@ This page contains a library of resources i've put together while trying out new
 # Styling
 * [SCSS and SASS](http://sass-lang.com/)
 * [Styling React with SCSS](http://hugogiraudel.com/2015/06/18/styling-react-components-in-sass/)
+* [Foundation building blocks](http://zurb.com/building-blocks) - example building blocks of foundation
 
 # Testing
 * [JSBIN to quickly test code online](http://jsbin.com)
