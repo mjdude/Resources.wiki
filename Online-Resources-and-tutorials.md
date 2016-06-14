@@ -14,6 +14,7 @@ This page contains a library of resources i've put together while trying out new
 * [Noisebridge front end web development](https://www.noisebridge.net/wiki/PyClass)
 * [First react app with bootstrap](http://tutorialzine.com/2015/04/first-webapp-react/)
 * [Setting up Webpack for ES6, React, SASS and Bootstrap](http://andrejgajdos.com/setting-up-webpack-for-es6-react-sass-and-bootstrap/)
+* [HTML DOM event with Javascript](http://www.w3schools.com/js/js_htmldom_events.asp) - Such as onClick and onChange
 
 ### React
 * [Facebook React Docs](https://facebook.github.io/react)
