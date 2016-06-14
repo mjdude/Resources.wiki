@@ -40,6 +40,7 @@ This page contains a library of resources i've put together while trying out new
 # Machine Learning
 * [Andrew Ng Coursera Machine Learning](https://www.coursera.org/learn/machine-learning/home/welcome)
 * [NodeJS simple recommendation engine](https://www.toptal.com/algorithms/predicting-likes-inside-a-simple-recommendation-engine) 
+* [Stanford Course & Resource On Machine Learning](http://cs229.stanford.edu/materials.html)
    
 ### Algo-Trading
 Initial focus will be on crypto-currencies (e.g. Etherium)
