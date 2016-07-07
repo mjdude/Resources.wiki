@@ -7,6 +7,7 @@ This page contains a library of resources i've put together while trying out new
 * [Exercism.io] (http://exercism.io/) (practice problems, runs in command line)
 * [Code Wars](http://www.codewars.com/) (practice problems)
 * [RegEx 101](https://regex101.com/) (practice and test regular expressions)
+* [Saving Terminal Commands In Ubuntu via Alias] (http://ubuntuforums.org/showthread.php?t=1058993)
 
 # Javascript
 * [Nodeschool.io] (http://nodeschool.io/) (downloadable JavaScript and NodeJS tutorials)
