@@ -19,6 +19,7 @@ This page contains a library of resources i've put together while trying out new
 * [OCR in Node](https://github.com/desmondmorris/node-tesseract)
 * [Discussion of OCR in Node](https://www.reddit.com/r/node/comments/36at8g/what_is_the_best_ocr_solution_for_node/)
 * [tesseract OCR in JS](http://tesseract.projectnaptha.com/)
+
 ### React
 * [Facebook React Docs](https://facebook.github.io/react)
 * [React Component Lifecycle](http://busypeoples.github.io/post/react-component-lifecycle/)
