@@ -32,6 +32,7 @@ This page contains a library of resources i've put together while trying out new
 ### Server (Express, Mongo, APIs, Mongoose)
 * [Tutorial - Easily Develop Node.js and MongoDB Apps with Mongoose] (https://scotch.io/tutorials/using-mongoosejs-in-node-js-and-mongodb-applications)
 * [Tutorial for setting up a RESTful API with mongo and express](http://adrianmejia.com/blog/2014/10/01/creating-a-restful-api-tutorial-with-nodejs-and-mongodb/)
+* [Build a RESTful API Using Node and Express 4](https://scotch.io/tutorials/build-a-restful-api-using-node-and-express-4)
 
 
 # Python
