@@ -8,6 +8,10 @@ This page contains a library of resources i've put together while trying out new
 * [Code Wars](http://www.codewars.com/) (practice problems)
 * [RegEx 101](https://regex101.com/) (practice and test regular expressions)
 * [Saving Terminal Commands In Ubuntu via Alias] (http://ubuntuforums.org/showthread.php?t=1058993)
+* [Building scale able node App ](https://news.ycombinator.com/item?id=12135484)
+
+# Templates
+* [Hackathon Template, has many features to strip from](https://github.com/sahat/hackathon-starter)
 
 # Javascript
 * [Nodeschool.io] (http://nodeschool.io/) (downloadable JavaScript and NodeJS tutorials)
