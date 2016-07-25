@@ -34,6 +34,11 @@ This page contains a library of resources i've put together while trying out new
 * [Tutorial for setting up a RESTful API with mongo and express](http://adrianmejia.com/blog/2014/10/01/creating-a-restful-api-tutorial-with-nodejs-and-mongodb/)
 * [Tutorial - Build a RESTful API Using Node and Express 4](https://scotch.io/tutorials/build-a-restful-api-using-node-and-express-4)
 
+### Webpack
+* [Webpack configuration doc](https://webpack.github.io/docs/configuration.html)
+* Add the following to webpack for to see sourcemaps (for testing):
+`devtool: 'cheap-module-eval-source-map'`
+
 
 # Python
 * [Noisebridge Pyclasses](https://www.noisebridge.net/wiki/PyClass)
@@ -48,9 +53,6 @@ This page contains a library of resources i've put together while trying out new
 * [MJs assertion library for JS](https://github.com/mjackson/expect)
 * [JS test runner - Karma] (https://karma-runner.github.io/0.13/index.html)
 * [JS test framework - Mocha] (https://mochajs.org/) - Use this with a test runner like Karma
-
-* Add the following to webpack for to see sourcemaps (for testing):
-`devtool: 'cheap-module-eval-source-map'`
 
 ### Website testing
 * [Analyse website loading and optimise at pingdom](https://tools.pingdom.com/)
