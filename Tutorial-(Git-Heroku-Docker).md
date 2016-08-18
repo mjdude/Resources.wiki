@@ -12,11 +12,11 @@
   * Stash : `git stash save --keep-index` 
   * Drop: `git stash drop` 
 
-## Heroku
+# Heroku
 
 * Build non master branch on heroku (where 'test' is the branch and 'heroku' is the git remote) `git push heroku test:master`
 
-## Docker
+# Docker
 
 * [Remove docker images](http://stackoverflow.com/questions/17665283/how-does-one-remove-an-image-in-docker)
 * Delete all stopped containers
