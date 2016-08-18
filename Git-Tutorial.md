@@ -19,3 +19,11 @@
 # Links
 * [How to revert Git](http://stackoverflow.com/questions/4114095/revert-git-repo-to-a-previous-commit)
 * [How to discard unstaged changes](http://stackoverflow.com/questions/52704/how-do-you-discard-unstaged-changes-in-git#12184274)
+
+## Docker
+
+* [Remove docker images](http://stackoverflow.com/questions/17665283/how-does-one-remove-an-image-in-docker)
+* Delete all stopped containers
+`docker rm $( docker ps -q -f status=exited)`
+* Delete all dangling (unused) images
+`docker rmi $( docker images -q -f dangling=true)`
