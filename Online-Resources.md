@@ -57,6 +57,13 @@ This page contains a library of resources i've put together while trying out new
 ### Website testing
 * [Analyse website loading and optimise at pingdom](https://tools.pingdom.com/)
 
+# Deployment
+
+## Docker
+* [React , Webpack NodeJS Docker example](http://stackoverflow.com/questions/37936422/docker-nodejs-for-reactjs)
+* [Dockerize Node JS app](https://nodejs.org/en/docs/guides/nodejs-docker-webapp/)
+* [Developing with Docker and Webpack turorial](http://dapperdeveloper.com/2016/05/18/developing-with-docker-and-webpack/) 
+
 # Machine Learning
 * [Data Science Trello Board](https://trello.com/b/rbpEfMld) - Many resources from free books on ML to using Python
 * [Andrew Ng Coursera Machine Learning](https://www.coursera.org/learn/machine-learning/home/welcome)
