@@ -44,6 +44,7 @@ This page contains a library of resources i've put together while trying out new
 ## Firebase
 * [Example Firebase queries](https://firebase.googleblog.com/2013/10/queries-part-1-common-sql-queries.html#byid)
 * [Queries returning null](http://stackoverflow.com/questions/29462589/firebase-query-returns-null)
+* [Indexing data to improve performance](https://www.firebase.com/docs/security/guide/indexing-data.html)
 
 # Python
 * [Noisebridge Pyclasses](https://www.noisebridge.net/wiki/PyClass)
