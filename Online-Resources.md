@@ -42,7 +42,7 @@ This page contains a library of resources i've put together while trying out new
 # Database
 
 ## Firebase
-[Firebase queries](https://firebase.googleblog.com/2013/10/queries-part-1-common-sql-queries.html#byid)
+[Example Firebase queries](https://firebase.googleblog.com/2013/10/queries-part-1-common-sql-queries.html#byid)
 
 # Python
 * [Noisebridge Pyclasses](https://www.noisebridge.net/wiki/PyClass)
