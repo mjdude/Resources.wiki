@@ -42,7 +42,8 @@ This page contains a library of resources i've put together while trying out new
 # Database
 
 ## Firebase
-[Example Firebase queries](https://firebase.googleblog.com/2013/10/queries-part-1-common-sql-queries.html#byid)
+* [Example Firebase queries](https://firebase.googleblog.com/2013/10/queries-part-1-common-sql-queries.html#byid)
+* [Queries returning null](http://stackoverflow.com/questions/29462589/firebase-query-returns-null)
 
 # Python
 * [Noisebridge Pyclasses](https://www.noisebridge.net/wiki/PyClass)
