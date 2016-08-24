@@ -11,7 +11,7 @@ This page contains a library of resources i've put together while trying out new
 * [Building scale able node App](https://medium.com/unboxd/how-i-built-an-app-with-500-000-users-in-5-days-on-a-100-server-77deeb238e83#.vazq4dics)
 * [Building scale able node App - Hacker News Comments](https://news.ycombinator.com/item?id=12135484)
 * [Installing Ubuntu onto a USB](http://ubuntuhandbook.org/index.php/2014/11/install-real-ubuntu-os-usb-drive/)
-* [Installing ubuntu onto a pen drive](http://askubuntu.com/questions/170454/can-i-install-ubuntu-to-my-32-gb-usb-pen-drive)
+* [Installing Ubuntu onto a USB - Askubuntu solution](http://askubuntu.com/questions/170454/can-i-install-ubuntu-to-my-32-gb-usb-pen-drive)
 
 # Templates
 * [Hackathon Template, has many features to strip from](https://github.com/sahat/hackathon-starter)
