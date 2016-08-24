@@ -72,6 +72,8 @@ This page contains a library of resources i've put together while trying out new
 * [Dockerize Node JS app](https://nodejs.org/en/docs/guides/nodejs-docker-webapp/)
 * [Developing with Docker and Webpack turorial](http://dapperdeveloper.com/2016/05/18/developing-with-docker-and-webpack/) 
 
+# SHELL
+* [Globbing in Ubuntu, globbing is like regex for files and directories](https://help.ubuntu.com/community/ShellGlobbing)
 # Machine Learning
 * [Data Science Trello Board](https://trello.com/b/rbpEfMld) - Many resources from free books on ML to using Python
 * [Andrew Ng Coursera Machine Learning](https://www.coursera.org/learn/machine-learning/home/welcome)
