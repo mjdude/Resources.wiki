@@ -76,6 +76,7 @@ This page contains a library of resources i've put together while trying out new
 * [React , Webpack NodeJS Docker example](http://stackoverflow.com/questions/37936422/docker-nodejs-for-reactjs)
 * [Dockerize Node JS app](https://nodejs.org/en/docs/guides/nodejs-docker-webapp/)
 * [Developing with Docker and Webpack turorial](http://dapperdeveloper.com/2016/05/18/developing-with-docker-and-webpack/) 
+* [Getting started with Docker for Nodejs](https://www.airpair.com/node.js/posts/getting-started-with-docker-for-the-nodejs-dev)
 
 # SHELL
 * [Globbing in Ubuntu, globbing is like regex for files and directories](https://help.ubuntu.com/community/ShellGlobbing)
