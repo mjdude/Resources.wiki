@@ -72,6 +72,9 @@ This page contains a library of resources i've put together while trying out new
 
 # Deployment
 
+## Dokku
+* [A Herokish deployment using docker](https://github.com/dokku/dokku)
+
 ## Docker
 * [React , Webpack NodeJS Docker example](http://stackoverflow.com/questions/37936422/docker-nodejs-for-reactjs)
 * [Dockerize Node JS app](https://nodejs.org/en/docs/guides/nodejs-docker-webapp/)
