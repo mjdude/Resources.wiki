@@ -81,6 +81,10 @@ This page contains a library of resources i've put together while trying out new
 * [Developing with Docker and Webpack turorial](http://dapperdeveloper.com/2016/05/18/developing-with-docker-and-webpack/) 
 * [Getting started with Docker for Nodejs](https://www.airpair.com/node.js/posts/getting-started-with-docker-for-the-nodejs-dev)
 
+## VirtualBox
+* Also install virtualbox-dkms and virtualbox-guest-dkms, Link: 
+ [Ubuntu virtual box deps](http://askubuntu.com/questions/705720/virtualbox-kernel-driver-not-installed-error-despite-running-sbin-vboxconfig/814020#814020)
+
 # SHELL
 * [Globbing in Ubuntu, globbing is like regex for files and directories](https://help.ubuntu.com/community/ShellGlobbing)
 
