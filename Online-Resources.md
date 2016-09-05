@@ -43,6 +43,7 @@ This page contains a library of resources i've put together while trying out new
 * [Webpack configuration doc](https://webpack.github.io/docs/configuration.html)
 * Add the following to webpack for to see sourcemaps (for testing):
 `devtool: 'cheap-module-eval-source-map'`
+* [Webpack: The Missing Tutorial](https://github.com/shekhargulati/52-technologies-in-2016/blob/master/36-webpack/README.md)
 
 # Database
 
