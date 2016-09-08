@@ -56,6 +56,7 @@ This page contains a library of resources i've put together while trying out new
 * [Noisebridge Pyclasses](https://www.noisebridge.net/wiki/PyClass)
 
 # Styling
+* [Flexbox centering](https://www.kirupa.com/html5/centering_vertically_horizontally.htm)
 * [CSS converter for emails (inliner)](http://foundation.zurb.com/emails/inliner-v2.html)
 * [SCSS and SASS](http://sass-lang.com/)
 * [Styling React with SCSS](http://hugogiraudel.com/2015/06/18/styling-react-components-in-sass/)
