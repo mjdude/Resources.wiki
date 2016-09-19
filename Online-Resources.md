@@ -51,6 +51,9 @@ This page contains a library of resources i've put together while trying out new
 * [Example Firebase queries](https://firebase.googleblog.com/2013/10/queries-part-1-common-sql-queries.html#byid)
 * [Queries returning null](http://stackoverflow.com/questions/29462589/firebase-query-returns-null)
 * [Indexing data to improve performance](https://www.firebase.com/docs/security/guide/indexing-data.html)
+* [Add firebase to your server - Service Accounts](https://firebase.google.com/docs/server/setup)
+* [Create custom tokens in firebase](https://firebase.google.com/docs/auth/server/create-custom-tokens)
+* [Stackoverflow explanation on Server accounts and client accounts](http://stackoverflow.com/questions/39347591/firebase-3-3-x-nodejs-createuserwithemailandpassword-is-not-a-function/39358227#39358227)
 
 # Python
 * [Noisebridge Pyclasses](https://www.noisebridge.net/wiki/PyClass)
