@@ -13,6 +13,7 @@ This page contains a library of resources i've put together while trying out new
 * [Installing Ubuntu onto a USB](http://ubuntuhandbook.org/index.php/2014/11/install-real-ubuntu-os-usb-drive/)
 * [Installing Ubuntu onto a USB - Askubuntu solution](http://askubuntu.com/questions/307802/how-to-install-ubuntu-on-a-usb-stick)
 * [Count lines of code CLOC](http://cloc.sourceforge.net/)
+
 # Templates
 * [Hackathon Template, has many features to strip from](https://github.com/sahat/hackathon-starter)
 
