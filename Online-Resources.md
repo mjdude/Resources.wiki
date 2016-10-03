@@ -99,7 +99,10 @@ This page contains a library of resources i've put together while trying out new
 * [Andrew Ng Coursera Machine Learning](https://www.coursera.org/learn/machine-learning/home/welcome)
 * [NodeJS simple recommendation engine](https://www.toptal.com/algorithms/predicting-likes-inside-a-simple-recommendation-engine) 
 * [Stanford Course & Resource On Machine Learning](http://cs229.stanford.edu/materials.html)
-   
+ 
+### OCR - RECEIPT SCANNING
+*[Google cloud ocr tutorial](https://cloud.google.com/functions/docs/tutorials/ocr)
+
 ### Algo-Trading
 Initial focus will be on crypto-currencies (e.g. Etherium)
 * [Framework for algo trading in python](http://gbeced.github.io/pyalgotrade/)
