@@ -101,7 +101,9 @@ This page contains a library of resources i've put together while trying out new
 * [Stanford Course & Resource On Machine Learning](http://cs229.stanford.edu/materials.html)
  
 ### OCR - RECEIPT SCANNING
-*[Google cloud ocr tutorial](https://cloud.google.com/functions/docs/tutorials/ocr)
+* [Google cloud ocr tutorial](https://cloud.google.com/functions/docs/tutorials/ocr)
+* [Node JS vision API tutorial](https://googlecloudplatform.github.io/google-cloud-node/#/docs/vision/0.3.0/vision)
+* [Google cloud vision quickstart](https://cloud.google.com/vision/docs/quickstart)
 
 ### Algo-Trading
 Initial focus will be on crypto-currencies (e.g. Etherium)
