@@ -104,6 +104,7 @@ This page contains a library of resources i've put together while trying out new
 * [Google cloud ocr tutorial](https://cloud.google.com/functions/docs/tutorials/ocr)
 * [Node JS vision API tutorial](https://googlecloudplatform.github.io/google-cloud-node/#/docs/vision/0.3.0/vision)
 * [Google cloud vision quickstart](https://cloud.google.com/vision/docs/quickstart)
+* [Doc2Text ocr solution](https://news.ycombinator.com/item?id=12390565)
 
 ### Algo-Trading
 Initial focus will be on crypto-currencies (e.g. Etherium)
