@@ -110,6 +110,7 @@ This page contains a library of resources i've put together while trying out new
 
 ### Algo-Trading
 Initial focus will be on crypto-currencies (e.g. Etherium)
+* [Curated list Blockchain and Crytocurrency Resources] (https://github.com/McFrankline/Blockchain-stuff)
 * [Framework for algo trading in python](http://gbeced.github.io/pyalgotrade/)
 * [Predictive modelling vs rules based engine](http://systemtradersuccess.com/predictive-model-based-trading-systems-2/)
 * [Investopedia look at algorithmic strategies](http://www.investopedia.com/articles/active-trading/101014/basics-algorithmic-trading-concepts-and-examples.asp)
