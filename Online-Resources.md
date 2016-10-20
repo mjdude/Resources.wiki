@@ -100,6 +100,7 @@ This page contains a library of resources i've put together while trying out new
 * [NodeJS simple recommendation engine](https://www.toptal.com/algorithms/predicting-likes-inside-a-simple-recommendation-engine) 
 * [Stanford Course & Resource On Machine Learning](http://cs229.stanford.edu/materials.html)
 * [ujjwalkarn machine learning tutorial](https://github.com//ujjwalkarn//Machine-Learning-Tutorials)
+* [Introduction to Statistics and Basics of Mathematics for Data Science - The Hacker's Way](https://github.com/amitkaps/hackermath)
  
 ### OCR - RECEIPT SCANNING
 * [Google cloud ocr tutorial](https://cloud.google.com/functions/docs/tutorials/ocr)
