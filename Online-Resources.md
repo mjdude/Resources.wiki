@@ -58,6 +58,7 @@ This page contains a library of resources i've put together while trying out new
 
 # Python
 * [Noisebridge Pyclasses](https://www.noisebridge.net/wiki/PyClass)
+* [Python for javascript programmers](http://hg.toolness.com/python-for-js-programmers/raw-file/tip/PythonForJsProgrammers.html)
 
 # Styling
 * [Flexbox centering](https://www.kirupa.com/html5/centering_vertically_horizontally.htm)
