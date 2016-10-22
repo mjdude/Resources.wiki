@@ -1,3 +1,7 @@
+# Command Line
+* [size of folders](http://unix.stackexchange.com/questions/185764/how-do-i-get-the-size-of-a-directory-on-the-command-line)
+`du -sh`
+
 # Git Commands
 * See git history / log
 `git log`
