@@ -36,3 +36,13 @@
 `sudo curl -L "https://github.com/docker/compose/releases/download/1.9.0/docker-compose-Linux-x86_64" -o /usr/local/bin/docker-compose`
 
 Apply executable permissions: `chmod +x /usr/local/bin/docker-compose`
+
+* Alternatively if you have permission errors on /usr/local install to another directory and copy it over
+
+`curl -L "https://github.com/docker/compose/releases/download/1.9.0/docker-compose-Linux-x86_64" -o /tmp/docker-compose`
+
+Make docker-compose executable: `chmod +x /tmp/docker-compose`
+
+Then move it into /usr/local/bin: `sudo mv /tmp/docker-compose /usr/local/bin`
+
+ 
