@@ -31,7 +31,7 @@
 * Building a docker image in your directory (with a dockerfile in the directory)
 `docker build -t <name> .`
  -t <name> is needed to name the image so you can then run it
-run using `docker run <name>`
+* Run using `docker run -p PORT:PORT <name>` . where -p specifies the port e.g. -p 3000:3000
 * Delete all stopped containers
 `docker rm $( docker ps -q -f status=exited)`
 * Delete all dangling (unused) images
