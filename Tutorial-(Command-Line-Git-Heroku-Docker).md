@@ -28,6 +28,8 @@
 
 * [Remove docker images](http://stackoverflow.com/questions/17665283/how-does-one-remove-an-image-in-docker)
 * [Docker tutorial](http://prakhar.me/docker-curriculum/)
+* Building a docker image in your directory (with a dockerfile in the directory)
+`docker build .`
 * Delete all stopped containers
 `docker rm $( docker ps -q -f status=exited)`
 * Delete all dangling (unused) images
