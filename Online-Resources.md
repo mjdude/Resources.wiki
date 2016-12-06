@@ -95,6 +95,9 @@ This page contains a library of resources i've put together while trying out new
 # SHELL
 * [Globbing in Ubuntu, globbing is like regex for files and directories](https://help.ubuntu.com/community/ShellGlobbing)
 
+# TOOLS
+* [Using SED command in unix](http://www.grymoire.com/Unix/Sed.html#uh-0)
+
 # Machine Learning
 * [Data Science Trello Board](https://trello.com/b/rbpEfMld) - Many resources from free books on ML to using Python
 * [Andrew Ng Coursera Machine Learning](https://www.coursera.org/learn/machine-learning/home/welcome)
