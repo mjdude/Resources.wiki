@@ -49,4 +49,13 @@ Make docker-compose executable: `chmod +x /tmp/docker-compose`
 
 Then move it into /usr/local/bin: `sudo mv /tmp/docker-compose /usr/local/bin`
 
+* To attach yourself back to this container:
+
+List all running containers using `sudo docker ps`
+Find its ID
+Use `sudo docker attach [id]` to attach back to its terminal
+
+[Source](https://www.digitalocean.com/community/tutorials/docker-explained-how-to-containerize-and-use-nginx-as-a-proxy)
+
+[Docker Tutorial Link](http://prakhar.me/docker-curriculum/)
  
