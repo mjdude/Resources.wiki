@@ -32,6 +32,7 @@
 `docker build -t <name> .`
  -t <name> is needed to name the image so you can then run it
 * Run using `docker run -p PORT:PORT <name>` . where -p specifies the port e.g. -p 3000:3000
+* Pushing a docker image use `docker push <name>`
 * Delete all stopped containers
 `docker rm $( docker ps -q -f status=exited)`
 * Delete all dangling (unused) images
