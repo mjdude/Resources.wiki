@@ -60,3 +60,15 @@ Use `sudo docker attach [id]` to attach back to its terminal
 
 [Docker Tutorial Link](http://prakhar.me/docker-curriculum/)
  
+## Process for adding new service
+* Create new service
+* Create new docker file
+* Update docker-compose to include new service
+* Create new docker image 
+* Push image to docker hub
+* Add git repo access to docker cloud
+* Login into docker cloud (not hub) select new image
+* Configure automated build for production and staging
+* Add SSH_PRIVATE to environment variable
+* Save and build
+* Update docker cloud compose file new compose file (and new service)
