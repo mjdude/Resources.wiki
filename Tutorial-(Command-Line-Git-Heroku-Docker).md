@@ -60,11 +60,14 @@ Use `sudo docker attach [id]` to attach back to its terminal
 
 [Docker Tutorial Link](http://prakhar.me/docker-curriculum/)
 
-* Delete docker images and containers
+* Delete docker images and containers (-q returns numerical ids, $ allows for second command)
 Delete all containers
 `docker rm $(docker ps -a -q)`
 Delete all images
 `docker rmi $(docker images -q)`
+Delete docker networks
+`docker network rm $(docker network ls -q)`
+
  
 ## Process for adding new service
 * Create new service
