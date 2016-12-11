@@ -59,6 +59,12 @@ Use `sudo docker attach [id]` to attach back to its terminal
 [Source](https://www.digitalocean.com/community/tutorials/docker-explained-how-to-containerize-and-use-nginx-as-a-proxy)
 
 [Docker Tutorial Link](http://prakhar.me/docker-curriculum/)
+
+* Delete docker images and containers
+Delete all containers
+`docker rm $(docker ps -a -q)`
+Delete all images
+`docker rmi $(docker images -q)`
  
 ## Process for adding new service
 * Create new service
