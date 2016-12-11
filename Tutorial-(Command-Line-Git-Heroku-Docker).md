@@ -52,20 +52,20 @@ Then move it into /usr/local/bin: `sudo mv /tmp/docker-compose /usr/local/bin`
 
 * To attach yourself back to this container:
 
-List all running containers using `sudo docker ps`
-Find its ID
-Use `sudo docker attach [id]` to attach back to its terminal
+ * NEW: `docker exec -it <containerIdOrName> bash`
+
+ * OLD: List all running containers using `sudo docker ps` . Find its ID Use `sudo docker attach [id]` to attach back to its terminal
 
 [Source](https://www.digitalocean.com/community/tutorials/docker-explained-how-to-containerize-and-use-nginx-as-a-proxy)
 
 [Docker Tutorial Link](http://prakhar.me/docker-curriculum/)
 
 * Delete docker images and containers (-q returns numerical ids, $ allows for second command)
-Delete all containers
+ * Delete all containers
 `docker rm $(docker ps -a -q)`
-Delete all images
+ * Delete all images
 `docker rmi $(docker images -q)`
-Delete docker networks
+ * Delete docker networks
 `docker network rm $(docker network ls -q)`
 
  
