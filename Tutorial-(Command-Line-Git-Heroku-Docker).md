@@ -80,4 +80,4 @@ Then move it into /usr/local/bin: `sudo mv /tmp/docker-compose /usr/local/bin`
 * Configure automated build for production and staging
 * Add SSH_PRIVATE to environment variable
 * Save and build
-* Update docker cloud compose file new compose file (and new service)
+* Update docker cloud stack file (and new service) - add tags
