@@ -56,10 +56,6 @@ Then move it into /usr/local/bin: `sudo mv /tmp/docker-compose /usr/local/bin`
 
  * OLD: List all running containers using `sudo docker ps` . Find its ID Use `sudo docker attach [id]` to attach back to its terminal
 
-[Source](https://www.digitalocean.com/community/tutorials/docker-explained-how-to-containerize-and-use-nginx-as-a-proxy)
-
-[Docker Tutorial Link](http://prakhar.me/docker-curriculum/)
-
 * Delete docker images and containers (-q returns numerical ids, $ allows for second command)
  * Delete all containers
 `docker rm $(docker ps -a -q)`
@@ -68,6 +64,13 @@ Then move it into /usr/local/bin: `sudo mv /tmp/docker-compose /usr/local/bin`
  * Delete docker networks
 `docker network rm $(docker network ls -q)`
 
+* Run services on the same network (e.g. )
+`docker run -dp PORT:PORT --net <network_name> --name <name_you_want_on_network> <image_name> `
+
+## Resources (tutorials)
+[Source](https://www.digitalocean.com/community/tutorials/docker-explained-how-to-containerize-and-use-nginx-as-a-proxy)
+
+[Docker Tutorial Link](http://prakhar.me/docker-curriculum/)
  
 ## Process for adding new service
 * Create new service
