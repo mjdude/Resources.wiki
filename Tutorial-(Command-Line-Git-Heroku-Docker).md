@@ -68,9 +68,9 @@ Then move it into /usr/local/bin: `sudo mv /tmp/docker-compose /usr/local/bin`
 `docker run -dp PORT:PORT --net <network_name> --name <name_you_want_on_network> <image_name> `
 
 ## Resources (tutorials)
-[Source](https://www.digitalocean.com/community/tutorials/docker-explained-how-to-containerize-and-use-nginx-as-a-proxy)
-
 [Docker Tutorial Link](http://prakhar.me/docker-curriculum/)
+
+[Digital Ocean Tutorial](https://www.digitalocean.com/community/tutorials/docker-explained-how-to-containerize-and-use-nginx-as-a-proxy)
  
 ## Process for adding new service
 * Create new service
