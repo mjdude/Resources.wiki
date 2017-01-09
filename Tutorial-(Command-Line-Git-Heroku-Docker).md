@@ -26,9 +26,15 @@
 
 # Docker
 
-## Setup
+## Resources
 * [Remove docker images](http://stackoverflow.com/questions/17665283/how-does-one-remove-an-image-in-docker)
 * [Docker tutorial](http://prakhar.me/docker-curriculum/)
+
+## Setup
+* Main steps : 
+  * Install docker [Setup link](https://docs.docker.com/engine/installation/linux/ubuntulinux/)
+  * Add permission for non root user
+  * Install docker-compose (see below)
 * Installing docker-compose (version 1.9) on ubuntu 
 `sudo curl -L "https://github.com/docker/compose/releases/download/1.9.0/docker-compose-Linux-x86_64" -o /usr/local/bin/docker-compose`
 
