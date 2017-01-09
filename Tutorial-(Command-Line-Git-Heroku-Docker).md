@@ -26,17 +26,9 @@
 
 # Docker
 
+## Setup
 * [Remove docker images](http://stackoverflow.com/questions/17665283/how-does-one-remove-an-image-in-docker)
 * [Docker tutorial](http://prakhar.me/docker-curriculum/)
-* Building a docker image in your directory (with a dockerfile in the directory)
-`docker build -t <name> .`
- -t <name> is needed to name the image so you can then run it
-* Run using `docker run -p PORT:PORT <name>` . where -p specifies the port e.g. -p 3000:3000
-* Pushing a docker image use `docker push <name>`
-* Delete all stopped containers
-`docker rm $( docker ps -q -f status=exited)`
-* Delete all dangling (unused) images
-`docker rmi $( docker images -q -f dangling=true)`
 * Installing docker-compose (version 1.9) on ubuntu 
 `sudo curl -L "https://github.com/docker/compose/releases/download/1.9.0/docker-compose-Linux-x86_64" -o /usr/local/bin/docker-compose`
 
@@ -49,6 +41,17 @@ Apply executable permissions: `chmod +x /usr/local/bin/docker-compose`
 Make docker-compose executable: `chmod +x /tmp/docker-compose`
 
 Then move it into /usr/local/bin: `sudo mv /tmp/docker-compose /usr/local/bin`
+
+## Using Docker
+* Building a docker image in your directory (with a dockerfile in the directory)
+`docker build -t <name> .`
+ -t <name> is needed to name the image so you can then run it
+* Run using `docker run -p PORT:PORT <name>` . where -p specifies the port e.g. -p 3000:3000
+* Pushing a docker image use `docker push <name>`
+* Delete all stopped containers
+`docker rm $( docker ps -q -f status=exited)`
+* Delete all dangling (unused) images
+`docker rmi $( docker images -q -f dangling=true)`
 
 * To attach yourself back to this container:
 
