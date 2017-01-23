@@ -15,8 +15,8 @@
 * Discarding unsaved changes, first stash then drop.
   * Stash : `git stash save --keep-index` 
   * Drop: `git stash drop` 
-
-* [How to revert Git](http://stackoverflow.com/questions/4114095/revert-git-repo-to-a-previous-commit)
+* [How to revert Git tutorial](https://www.atlassian.com/git/tutorials/undoing-changes)
+* [How to revert Git StackOverflow](http://stackoverflow.com/questions/4114095/revert-git-repo-to-a-previous-commit)
 * [How to discard unstaged changes](http://stackoverflow.com/questions/52704/how-do-you-discard-unstaged-changes-in-git#12184274)
 
 
