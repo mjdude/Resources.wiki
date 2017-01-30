@@ -56,6 +56,9 @@ This page contains a library of resources i've put together while trying out new
 * [Create custom tokens in firebase](https://firebase.google.com/docs/auth/server/create-custom-tokens)
 * [Stackoverflow explanation on Server accounts and client accounts](http://stackoverflow.com/questions/39347591/firebase-3-3-x-nodejs-createuserwithemailandpassword-is-not-a-function/39358227#39358227)
 
+## MongoDb
+* [Installing robomongo on Ubuntu](http://askubuntu.com/questions/739297/how-to-install-robomongo-ubuntu-system-please-let-me-know/739321)
+
 # Python
 * [Noisebridge Pyclasses](https://www.noisebridge.net/wiki/PyClass)
 * [Python for javascript programmers](http://hg.toolness.com/python-for-js-programmers/raw-file/tip/PythonForJsProgrammers.html)
