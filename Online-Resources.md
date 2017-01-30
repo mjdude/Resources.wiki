@@ -124,3 +124,6 @@ Initial focus will be on crypto-currencies (e.g. Etherium)
 * [TSSB free tool for rapid RnD and testing of predictive trading] (http://www.tssbsoftware.com/)
 * [Seldon io, open source recommendation engine](http://www.seldon.io/)
 * [Two most important algorithms for predictive modelling](http://conferences.oreilly.com/strata/strata2012/public/schedule/detail/22658)
+
+# Mathematics 
+* [MIT linear algebra](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/index.htm)
