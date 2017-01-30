@@ -127,3 +127,4 @@ Initial focus will be on crypto-currencies (e.g. Etherium)
 
 # Mathematics 
 * [MIT linear algebra](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/index.htm)
+* [Linear Algebra notes from MIT course](http://math.mit.edu/~gs/linearalgebra/)
