@@ -2,6 +2,9 @@
 * [size of folders](http://unix.stackexchange.com/questions/185764/how-do-i-get-the-size-of-a-directory-on-the-command-line)
 `du -sh`
 
+* [Extract file](http://askubuntu.com/questions/25347/what-command-do-i-need-to-unzip-extract-a-tar-gz-file)
+`tar -xzvf 'filename'`
+
 # Git Commands
 * See git history / log
 `git log`
