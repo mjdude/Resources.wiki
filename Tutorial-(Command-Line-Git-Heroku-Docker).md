@@ -36,7 +36,7 @@
 ## Setup
 * Main steps : 
   * Install docker [Setup link](https://docs.docker.com/engine/installation/linux/ubuntulinux/)
-  * Add permission for non root user
+  * Add permission for non root user (remember to restart pc after this)
   * Install docker-compose (see below)
 * Installing docker-compose (version 1.9) on ubuntu 
 `sudo curl -L "https://github.com/docker/compose/releases/download/1.9.0/docker-compose-Linux-x86_64" -o /usr/local/bin/docker-compose`
