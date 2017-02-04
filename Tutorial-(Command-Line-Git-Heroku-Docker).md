@@ -52,6 +52,8 @@ Make docker-compose executable: `chmod +x /tmp/docker-compose`
 Then move it into /usr/local/bin: `sudo mv /tmp/docker-compose /usr/local/bin`
 
 ## Using Docker
+* List docker containers with `docker ps -a`
+* List docker images with `docker images`
 * Building a docker image in your directory (with a dockerfile in the directory)
 `docker build -t <name> .`
  -t <name> is needed to name the image so you can then run it
