@@ -2,7 +2,12 @@
 * [Size of folders](http://unix.stackexchange.com/questions/185764/how-do-i-get-the-size-of-a-directory-on-the-command-line)
 `du -sh`
 
-* [Extract file](http://askubuntu.com/questions/25347/what-command-do-i-need-to-unzip-extract-a-tar-gz-file)
+## Decompressing / Unzip
+
+* [Zip Files](http://askubuntu.com/questions/86849/how-to-unzip-a-zip-file-from-the-terminal)
+`unzip file.zip`
+
+* [TAR GZ files extract file](http://askubuntu.com/questions/25347/what-command-do-i-need-to-unzip-extract-a-tar-gz-file)
 `tar -xzvf 'filename'`
 
 # Git Commands
