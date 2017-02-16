@@ -2,6 +2,12 @@
 * [Size of folders](http://unix.stackexchange.com/questions/185764/how-do-i-get-the-size-of-a-directory-on-the-command-line)
 `du -sh`
 
+* [Create Symbolic Link](https://ubuntuforums.org/showthread.php?t=1528009)
+`cd /usr/local/bin`
+`sudo ln -s /usr/local/myprograms/luckybackup_script/lbprofile1 .`
+
+Which will create the link with the same name as the destination file. (If you want to give your link a different name, simply put the name instead of the .
+
 ## Decompressing / Unzip
 
 * [Zip Files](http://askubuntu.com/questions/86849/how-to-unzip-a-zip-file-from-the-terminal)
