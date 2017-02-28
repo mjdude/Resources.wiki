@@ -14,6 +14,9 @@ This page contains a library of resources i've put together while trying out new
 * [Installing Ubuntu onto a USB - Askubuntu solution](http://askubuntu.com/questions/307802/how-to-install-ubuntu-on-a-usb-stick)
 * [Count lines of code CLOC](http://cloc.sourceforge.net/)
 
+# Wireframing
+* [Pencil - Wireframing tool like balsamiq](https://github.com/evolus/pencil/)
+
 # Templates
 * [Hackathon Template, has many features to strip from](https://github.com/sahat/hackathon-starter)
 
