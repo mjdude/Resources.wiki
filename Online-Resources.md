@@ -73,6 +73,10 @@ This page contains a library of resources i've put together while trying out new
 * [Styling React with SCSS](http://hugogiraudel.com/2015/06/18/styling-react-components-in-sass/)
 * [Foundation building blocks](http://zurb.com/building-blocks) - example building blocks of foundation
 * [MailChimp Email Templates and Guide](http://templates.mailchimp.com/)
+* [Skeleton Barebones CSS framework](http://getskeleton.com/)
+* [Configurable React Stateless Functional UI Components](https://github.com/jxnblk/rebass)
+* [Hyperapp 1kb front end library for javascript](https://github.com/hyperapp/hyperapp)
+* [Reavel text react component by adrian](https://github.com/adrianmcli/react-reveal-text)
 
 # Testing
 * [JSBIN to quickly test code online](http://jsbin.com)
