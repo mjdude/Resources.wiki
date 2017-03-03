@@ -77,6 +77,7 @@ This page contains a library of resources i've put together while trying out new
 * [Configurable React Stateless Functional UI Components](https://github.com/jxnblk/rebass)
 * [Hyperapp 1kb front end library for javascript](https://github.com/hyperapp/hyperapp)
 * [Reavel text react component by adrian](https://github.com/adrianmcli/react-reveal-text)
+* [Storybook UI, realtime upadte if ui components](https://getstorybook.io/)
 
 # Testing
 * [JSBIN to quickly test code online](http://jsbin.com)
