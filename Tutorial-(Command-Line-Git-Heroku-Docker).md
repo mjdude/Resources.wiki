@@ -103,6 +103,7 @@ Then move it into /usr/local/bin: `sudo mv /tmp/docker-compose /usr/local/bin`
 * Create new service
 * Create new docker file
 * Update docker-compose to include new service
+* Update nginx proxy (if you are using one) to point to new service
 * Create new docker image 
 * Push image to docker hub
 * Add git repo access to docker cloud
