@@ -8,6 +8,8 @@
 
 Which will create the link with the same name as the destination file. (If you want to give your link a different name, simply put the name instead of the .
 
+* [How to run .sh files](http://askubuntu.com/questions/38661/how-do-i-run-sh-files)
+
 ## Decompressing / Unzip
 
 * [Zip Files](http://askubuntu.com/questions/86849/how-to-unzip-a-zip-file-from-the-terminal)
