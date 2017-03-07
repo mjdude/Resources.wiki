@@ -67,7 +67,7 @@ Then move it into /usr/local/bin: `sudo mv /tmp/docker-compose /usr/local/bin`
 ## Using Docker
 * List docker containers with `docker ps -a`
 * List docker images with `docker images`
-* Building a docker image in your directory (with a dockerfile in the directory)
+* Building a docker image in your directory (with a dockerfile in the directory, name can contain tag e.g. name:staging)
 `docker build -t <name> .`
  -t <name> is needed to name the image so you can then run it
 * Run using `docker run -p PORT:PORT <name>` . where -p specifies the port e.g. -p 3000:3000
@@ -99,6 +99,8 @@ Then move it into /usr/local/bin: `sudo mv /tmp/docker-compose /usr/local/bin`
 e.g. `$docker tag b1e4g816d7f4 name/repo:staging`
 
 creates tag staging
+
+or build with staging tag `docker build -t name/repo:tag .`
 
 ## Resources (tutorials)
 [Docker Tutorial Link](http://prakhar.me/docker-curriculum/)
