@@ -121,3 +121,4 @@ or build with staging tag `docker build -t name/repo:tag .`
 * Add SSH_PRIVATE to environment variable
 * Save and build
 * Update docker cloud stack file (and new service) - add tags
+* IF your service has a new node tag (e.g. dashboard ) add it to the node cluster / node 
