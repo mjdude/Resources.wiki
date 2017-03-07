@@ -94,6 +94,12 @@ Then move it into /usr/local/bin: `sudo mv /tmp/docker-compose /usr/local/bin`
 * Run services on the same network (e.g. )
 `docker run -dp PORT:PORT --net <network_name> --name <name_you_want_on_network> <image_name> `
 
+* [Tag docker images](https://docs.docker.com/engine/getstarted/step_six/#step-1-tag-and-push-the-image)
+`docker tag <imageid> <name and tag> `
+e.g. `$docker tag b1e4g816d7f4 name/repo:staging`
+
+creates tag staging
+
 ## Resources (tutorials)
 [Docker Tutorial Link](http://prakhar.me/docker-curriculum/)
 
@@ -105,6 +111,7 @@ Then move it into /usr/local/bin: `sudo mv /tmp/docker-compose /usr/local/bin`
 * Update docker-compose to include new service
 * Update nginx proxy (if you are using one) to point to new service
 * Create new docker image 
+* tag docker image (staging / production etc)
 * Push image to docker hub
 * Add git repo access to docker cloud
 * Login into docker cloud (not hub) select new image
