@@ -111,7 +111,7 @@ or build with staging tag `docker build -t name/repo:tag .`
 * Create new service
 * Create new docker file
 * Update docker-compose to include new service
-* Update nginx proxy (if you are using one) to point to new service
+* Update nginx proxy if service has a endpoint facing the web(e.g. website, rest api) also update DNS setting to point to nginx machine
 * Create new docker image 
 * tag docker image (staging / production etc)
 * Push image to docker hub
