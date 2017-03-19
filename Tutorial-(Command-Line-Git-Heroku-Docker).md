@@ -1,4 +1,8 @@
 # Command Line
+
+* [Check Environment Variables in Ubuntu](http://stackoverflow.com/questions/27935533/is-there-a-way-to-display-node-env-from-the-command-line) 
+  * in bash `echo $<environemnt variable name>` e.g. `echo $NODE_ENV`
+
 * [Size of folders](http://unix.stackexchange.com/questions/185764/how-do-i-get-the-size-of-a-directory-on-the-command-line)
 `du -sh`
 
