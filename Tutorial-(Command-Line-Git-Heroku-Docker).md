@@ -22,6 +22,18 @@ Which will create the link with the same name as the destination file. (If you w
 * [TAR GZ files extract file](http://askubuntu.com/questions/25347/what-command-do-i-need-to-unzip-extract-a-tar-gz-file)
 `tar -xzvf 'filename'`
 
+## Modifying terminals
+* [Install iterm2 - updated terminal](https://www.iterm2.com/)
+* [Install oh my zsh](http://ohmyz.sh/)
+  * This is for syntax highlighting, auto completion and other modifications
+  * install zsh syntax highlighting plugin and add to .zshrc file [link](https://github.com/zsh-users/zsh-syntax-highlighting)
+  * install zsh autocometion and add to .zshrc file [link](https://github.com/zsh-users/zsh-autosuggestions)
+`plugins=(git zsh-autosuggestions zsh-syntax-highlighting)`
+
+* [Install z - for traversing the terminal] (https://github.com/rupa/z)
+  * Add to .zshrc file 
+`# init z`
+`. ~/tools/z.sh`
 # Git Commands
 * See git history / log
 `git log`
