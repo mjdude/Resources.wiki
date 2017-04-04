@@ -105,6 +105,7 @@ This page contains a library of resources i've put together while trying out new
 
 ## Tunelling (show apps running on your machine)
 * [ngrok secure tunnelling](https://ngrok.com/)
+* [See ngrock stats](http://localhost:4040)
 
 # SHELL
 * [Globbing in Ubuntu, globbing is like regex for files and directories](https://help.ubuntu.com/community/ShellGlobbing)
