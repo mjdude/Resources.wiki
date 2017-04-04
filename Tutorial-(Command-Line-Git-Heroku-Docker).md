@@ -138,3 +138,12 @@ or build with staging tag `docker build -t name/repo:tag .`
 * Save and build
 * Update docker cloud stack file (and new service) - add tags
 * IF your service has a new node tag (e.g. dashboard ) add it to the node cluster / node 
+
+# Testing
+
+## Rest API and Webhooks with ngrok
+
+* Install ngrok
+* Run your webservice / api 
+* call ngrok against the port number of you service you want to test e.g  for service running on 3000 `ngrok http 3000`
+* See details stats on the request go to http://localhost:4040 
