@@ -126,11 +126,10 @@ or build with staging tag `docker build -t name/repo:tag .`
 ## Process for adding new service
 * Create new service
 * Create new docker file
+* Push image to docker hub
 * Update docker-compose to include new service
-* Update nginx proxy if service has a endpoint facing the web(e.g. website, rest api) also update DNS setting to point to nginx machine
 * Create new docker image 
 * tag docker image (staging / production etc)
-* Push image to docker hub
 * Add git repo access to docker cloud
 * Login into docker cloud (not hub) select new image
 * Configure automated build for production and staging
@@ -138,6 +137,7 @@ or build with staging tag `docker build -t name/repo:tag .`
 * Save and build
 * Update docker cloud stack file (and new service) - add tags
 * IF your service has a new node tag (e.g. dashboard ) add it to the node cluster / node 
+* Update nginx proxy if service has a endpoint facing the web(e.g. website, rest api) also update DNS setting to point to nginx machine
 
 # Testing
 
