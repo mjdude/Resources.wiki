@@ -127,7 +127,7 @@ or build with staging tag `docker build -t name/repo:tag .`
 * Create new service
 * Create new docker file
 * Update docker-compose to include new service
-* Create new docker image 
+* Create new docker image (build image)
 * Push image to docker hub
 * tag docker image (staging / production etc)
 * Add git repo access to docker cloud
