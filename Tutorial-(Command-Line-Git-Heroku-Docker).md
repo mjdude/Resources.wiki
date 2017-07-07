@@ -139,6 +139,10 @@ or build with staging tag `docker build -t name/repo:tag .`
 * IF your service has a new node tag (e.g. dashboard ) add it to the node cluster / node 
 * Update nginx proxy if service has a endpoint facing the web(e.g. website, rest api) also update DNS setting to point to nginx machine
 
+# Setting up ML environment
+* Install miniconda (a stripped down version of anaconda)
+[Link](https://conda.io/docs/install/quick.html#miniconda-quick-install-requirements)
+
 # Testing
 
 ## Rest API and Webhooks with ngrok
